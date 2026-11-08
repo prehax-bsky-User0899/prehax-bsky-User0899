@@ -1,3 +1,5 @@
 ただの音ゲーマー兼ブルアカ民です
+<br>
 愛媛に生息してます
-CHUNITHM Rating:13.15
+<br>
+CHUNITHM Rating:15.45
